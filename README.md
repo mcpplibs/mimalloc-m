@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/mimalloc) as the `mimalloc` feature (`import mcpplibs.mwrap.mimalloc;`). This repository and its published packages stay as they are and get no new releases.
+
 # mimalloc
 
 > mimalloc, Microsoft's general-purpose allocator, through C++23 modules.
