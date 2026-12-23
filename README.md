@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/mimalloc) as the `mimalloc` feature (`import mcpplibs.mwrap.mimalloc;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`mimalloc`](https://github.com/mcpplibs/mwrap/tree/main/modules/mimalloc) is maintained; it gets no new releases.
 
 # mimalloc
 
